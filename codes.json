@@ -179,14 +179,6 @@
    "status": "active",
    "used": true,
    "usedOn": "2026-10-12"
-  },
-  {
-   "game": "WUWA",
-   "code": "TESTCODE123",
-   "rewards": "Test only - tap the button to try it",
-   "added": "2026-11-26",
-   "expires": "2026-11-27",
-   "status": "active"
   }
  ]
 }
