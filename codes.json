@@ -6,7 +6,7 @@
    "rewards": "500 Crystals",
    "added": "2026-10-21",
    "expires": "2026-11-18",
-   "status": "active",
+   "status": "expired",
    "used": true,
    "usedOn": "2026-10-22"
   },
@@ -56,7 +56,7 @@
    "rewards": "5 Lumina Lens",
    "added": "2026-11-04",
    "expires": "2026-11-17",
-   "status": "active",
+   "status": "expired",
    "used": true,
    "usedOn": "2026-11-11"
   },
@@ -179,6 +179,22 @@
    "status": "active",
    "used": true,
    "usedOn": "2026-10-12"
+  },
+  {
+   "game": "CZN",
+   "code": "THANKYOUCZN",
+   "rewards": "500 Crystals",
+   "added": "2026-11-28",
+   "expires": "2026-12-02",
+   "status": "active"
+  },
+  {
+   "game": "CZN",
+   "code": "CZNNOVEMBERGIFT2",
+   "rewards": "2 Tear of God, 5 Lumina Lens",
+   "added": "2026-11-28",
+   "expires": "2026-12-13",
+   "status": "active"
   }
  ]
 }
