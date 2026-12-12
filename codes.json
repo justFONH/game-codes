@@ -195,6 +195,30 @@
       "added": "2026-11-28",
       "expires": "2026-12-13",
       "status": "active"
+    },
+    {
+      "game": "WUWA",
+      "code": "NEWFEDERATION",
+      "rewards": "100 Astrite, 3 Premium Resonance Potions, 2 Advanced Revival Inhalers (4.0 livestream)",
+      "added": "2026-12-12",
+      "expires": "2026-12-13",
+      "status": "active"
+    },
+    {
+      "game": "WUWA",
+      "code": "CHAPTEROFTHEYEAR",
+      "rewards": "100 Astrite, 2 Premium Enclosure Tank III, 40,000 Shell Credits (4.0 livestream)",
+      "added": "2026-12-12",
+      "expires": "2026-12-13",
+      "status": "active"
+    },
+    {
+      "game": "WUWA",
+      "code": "MECHREADY",
+      "rewards": "100 Astrite, 20 Premium Tuners, 5 Advanced Sealed Tubes (4.0 livestream)",
+      "added": "2026-12-12",
+      "expires": "2026-12-13",
+      "status": "active"
     }
   ]
 }
